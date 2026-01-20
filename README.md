@@ -550,12 +550,8 @@ Contribuições são sempre bem-vindas! Sinta-se à vontade para:
 
 ---
 
-## 👥 Autores
 
-**Desenvolvedor Principal**
-- GitHub: [@seu-usuario](https://github.com/seu-usuario)
 
----
 
 ## 📝 Licença
 
@@ -604,19 +600,6 @@ Made with ❤️ and ☕
 
 </div>
 
----
 
-## 📞 Contato e Suporte
 
-- 📧 **Email:** seu-email@exemplo.com
-- 💬 **Issues:** [GitHub Issues](https://github.com/seu-usuario/jogos-visao-computacional/issues)
-- 🐦 **Twitter:** [@seu-twitter](https://twitter.com/seu-twitter)
-
----
-
-<div align="center">
-
-**⭐ Se você achou este projeto interessante, considere dar uma estrela! ⭐**
-
-</div>
 
