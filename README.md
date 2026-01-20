@@ -573,32 +573,9 @@ The above copyright notice and this permission notice shall be included in all
 copies or substantial portions of the Software.
 ```
 
----
-
-## 🙏 Agradecimentos
-
-- 🎨 **MediaPipe Team** - Pela incrível biblioteca de detecção
-- 🐍 **Pygame Community** - Pelo engine de jogos poderoso
-- 👥 **OpenCV Contributors** - Pela ferramenta essencial de visão computacional
-- 🌟 **Todos os usuários** que testam e sugerem melhorias!
-
----
-
-## ⭐ **Gostou do Projeto?**
-
-Se este projeto foi útil para você, considere dar uma ⭐ no repositório!
-
----
-
-<div align="center">
-
-**🎮 Divirta-se jogando! 🎮**
-
-Made with ❤️ and ☕
-
 ![Visitor Count](https://visitor-badge.laobi.icu/badge?page_id=seu-usuario.jogos-visao-computacional)
 
-</div>
+
 
 
 
